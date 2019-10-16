@@ -1,6 +1,6 @@
-## Ricerca
+### Ricerca
 
-### K. Collins, B. Kapralos, H. Tessler, _The Oxford Handbook of Intercative Audio_, 2014, Oxford University Press
+#### K. Collins, B. Kapralos, H. Tessler, _The Oxford Handbook of Intercative Audio_, 2014, Oxford University Press
 
 * J. P. Herzer, _Acoustic Scenography and Interactive Audio: Sound Design for Built Environments_
 
