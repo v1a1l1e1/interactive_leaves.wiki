@@ -43,4 +43,4 @@
 
 #### x. Yyyy, _Tecno-socialità_
 
-#### 
+#### J. Maeda, _Le regole della semplicità_, 1234, Mondadori
