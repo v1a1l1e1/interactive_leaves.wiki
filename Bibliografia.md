@@ -53,7 +53,7 @@ Libri di divulgazione ed approfondimento sulla nuova visione della vita come pro
 
 La visione sistemica associata a processi cognitivi, sociali, culturali
 
-* X. Yyyy, _Cervelli formicai imperi_, 1234, Bolati Boringhieri
+* A. Gandolfi, _Formicai, Imperi, Cervelli_, 1999, Bolati Boringhieri
 
 * G. Bateson, _Mente e Natura_, 1979, Adelphi
 
@@ -65,7 +65,7 @@ La visione sistemica associata a processi cognitivi, sociali, culturali
 
 Arti interattive, design e multimedialità. La percezione come modalità di fruizione e partecipazione attiva nella creazione dell'installazione
 
-* x. Yyyy, _Tecno-socialità_
+* C. Canali, _Tecno-socialità_, 2019, Postmedia Books
 
 * J. Maeda, _Le regole della semplicità_, 2006, Mondadori
 
