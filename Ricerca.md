@@ -15,3 +15,23 @@
 * M. Hoeberechts, J. Shantz, M. Katchabaw, _Delivering Interactive Experiences through the Emotional Adaptation of Automatically Composed Music_
 
 
+#### T. Hermann, A. Hunt, J. G. Neuhoff, _The sonification Handbook_, 2011, Logos Verlag
+
+
+#### _Spaces speak, are you listening?_, 1234, MIT Press
+
+
+***
+
+
+#### F. Capra, S. Manuso, _Discorso sulle erbe_, 2019, Aboca
+
+#### F. Capra, _Vita e natura_, 2014, Aboca
+
+#### X. Yyyy, _Cervelli formicai imperi, 1234, Bolati Boringhieri
+
+***
+
+#### x. Yyyy, _Tecno-socialità_
+
+#### 
