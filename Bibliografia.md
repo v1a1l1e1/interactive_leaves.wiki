@@ -31,7 +31,7 @@
 
 * T. Hermann, A. Hunt, J. G. Neuhoff, _The sonification Handbook_, 2011, Logos Verlag
 
-* _Spaces speak, are you listening?_, 1234, MIT Press
+* B. Blesser, L. Salter, _Spaces speak, are you listening?_, 2007, MIT Press
 
 
 ***
