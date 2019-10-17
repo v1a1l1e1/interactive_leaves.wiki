@@ -1,4 +1,10 @@
-### Ricerca
+## Fonti di Ricerca
+
+
+***
+
+### Audio Interattivo
+
 
 #### K. Collins, B. Kapralos, H. Tessler, _The Oxford Handbook of Intercative Audio_, 2014, Oxford University Press
 
@@ -14,14 +20,19 @@
 
 * M. Hoeberechts, J. Shantz, M. Katchabaw, _Delivering Interactive Experiences through the Emotional Adaptation of Automatically Composed Music_
 
+***
+
+### Sound Design
+
 
 #### T. Hermann, A. Hunt, J. G. Neuhoff, _The sonification Handbook_, 2011, Logos Verlag
-
 
 #### _Spaces speak, are you listening?_, 1234, MIT Press
 
 
 ***
+
+### Sistemi Emergenti, visione sistemica
 
 
 #### F. Capra, S. Manuso, _Discorso sulle erbe_, 2019, Aboca
@@ -31,6 +42,9 @@
 #### X. Yyyy, _Cervelli formicai imperi, 1234, Bolati Boringhieri
 
 ***
+
+### Analisi artistica/culturale
+
 
 #### x. Yyyy, _Tecno-socialità_
 
