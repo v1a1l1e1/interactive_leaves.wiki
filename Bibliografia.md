@@ -21,7 +21,7 @@
 
 * M. Schafer, _Il paesaggio sonoro_, 1234, LIM
 
-* B. Truax, _Acoustic Communiction_, 1234, XXX
+* B. Truax, _Acoustic Communication_, 1234, XXX
 
 * A.a.V.v., _Ecologia musicale_, 1234, XXX
 
